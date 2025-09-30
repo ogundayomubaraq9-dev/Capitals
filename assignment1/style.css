@@ -1,0 +1,207 @@
+ *{
+            box-sizing: border-box;
+        
+        }
+        body{
+            width: 100%;
+        }
+        .header{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-left: 20px;
+            padding-right: 20px;
+            background-color: rgb(104, 80, 49);
+            opacity: 80%;
+            position: absolute;
+            top: 0;
+            width: 100%;
+        }
+        nav a{
+            margin: 3px;
+            text-decoration: none;
+            color: wheat;
+            font-weight: bold;
+        }
+        .div0{
+            display: flex;
+            width: 80%;
+            margin-left: 10% ;
+            position: absolute;
+            top: 450px;
+           
+           }
+        .div1{
+            width: 24%;
+            margin: 1%;
+            text-align: center;
+            padding: 7px;
+            position: relative;
+            opacity: 80%;
+            height: 300px;
+            
+        }
+        #id1{
+            background-color: rgb(162, 211, 228);
+            
+            
+        }
+        #id2{
+            background-color: rgb(240, 126, 240);
+            
+            
+        }
+        #id3{
+            background-color: rgb(252, 176, 36);
+            
+        }
+        #id4{
+            background-color: rgb(253, 70, 70);
+            
+        }
+        .div2{
+            background-color: rgb(248, 247, 247);
+            position: absolute;
+            width: 100%;
+            bottom: 0%;
+            left: 0%;
+           height: 30px;
+           
+            
+        }
+        .div3{
+            background-color: lightskyblue;
+            color: whitesmoke;
+           
+            text-align: center;
+            font-size: larger;
+            display: flex; 
+            width: 100%; 
+        }
+         .div4{
+            width: 60%;
+        }
+        .div5{
+            width:30% ;
+        } 
+        .img{
+            display: flex;
+            padding-top: 50px;
+        }
+        .img1{
+            width: 25%;
+            
+        }
+        .img2{
+            width: 25%;
+        }
+        .img3{
+            width: 25%;
+        }
+        .img4{
+            width: 25%;
+        }
+
+
+        .divmobile, .label, .invest{
+            display: none;
+        }
+
+
+        @media screen and (max-width: 540px) {
+        .divmobile{
+            width: 65%;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+            
+        }
+        .invest{
+            width: 100%;
+           
+            text-align: center;
+            padding: 7px;
+            position: relative;
+            opacity: 80%;
+            height: 180px;
+            background-color: rgb(162, 211, 228);
+            display: block;
+        }
+        .label{
+            position: absolute;
+            width: 100%;
+            bottom: 0%;
+            left: 0%;
+            display: block;
+        }
+
+        .div0, .div1, .div2{
+            display: none;
+        }
+
+        .div3{
+            display: block;
+        }
+        .div3{
+            background-color: lightskyblue;
+            color: whitesmoke;
+           
+            text-align: center;
+            font-size: larger; 
+            width: 100%; 
+        }
+         .div4{
+            width: auto;
+        }
+        .div5{
+            width:auto ;
+        } 
+
+         .img{
+            display: block;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        .img1{
+            width: 50%;
+             display: block;
+            margin-right: auto;
+            margin-left: auto;
+            
+        }
+        .img2{
+            width: 50%;
+             display: block;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        .img3{
+            width: 50%;
+             display: block;
+            margin-right: auto;
+            margin-left: auto;
+        }
+        .img4{
+            width: 50%;
+             display: block;
+            margin-right: auto;
+            margin-left: auto;
+        }
+}
+
+
+
+
+
+
+.display{
+    display: flex;
+    width: 100%;
+}
+.display1{
+    display: block;
+}
+.display2{
+    display: block;
+}
+    
